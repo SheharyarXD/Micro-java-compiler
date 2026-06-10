@@ -1,0 +1,18 @@
+// Invalid MicroJava: Semantic Error - Type mismatch in assignment
+
+program TypeMismatch
+class Point {
+    int x;
+    int y;
+}
+{
+    void main()
+    int a;
+    Point p;
+    {
+        a = 10;
+        p = new Point;
+        a = p;  // Cannot assign class to int
+        print(a);
+    }
+}

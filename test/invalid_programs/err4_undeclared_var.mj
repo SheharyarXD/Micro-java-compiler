@@ -1,0 +1,12 @@
+// Invalid MicroJava: Semantic Error - Undeclared variable
+
+program UndeclaredVar
+{
+    void main()
+    int x;
+    {
+        x = 10;
+        y = 20;  // y is not declared
+        print(y);
+    }
+}

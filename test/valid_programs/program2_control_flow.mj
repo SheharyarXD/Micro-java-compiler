@@ -1,0 +1,26 @@
+// MicroJava Program 2: Control flow - if-else and while loops
+// Tests: conditionals, loops, relational operators
+
+program ControlFlowDemo
+final int MAX = 100;
+{
+    void main()
+    int num, count;
+    {
+        count = 0;
+        read(num);
+
+        // Count up to num using while loop
+        while (count < num) {
+            count = count + 1;
+            print(count);
+        }
+
+        // If-else demonstration
+        if (num > MAX) {
+            print(1);  // Signal: greater than MAX
+        } else {
+            print(0);  // Signal: less than or equal to MAX
+        }
+    }
+}

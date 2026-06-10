@@ -1,0 +1,42 @@
+============================================================
+TOKEN STREAM
+============================================================
+Token                Attribute              Line    Col
+------------------------------------------------------------
+PROGRAM              program                   3      1
+IDENT                DuplicateDecl             3      9
+LBRACE               {                         4      1
+VOID                 void                      5      5
+IDENT                main                      5     10
+LPAREN               (                         5     14
+RPAREN               )                         5     15
+IDENT                int                       6      5
+IDENT                x                         6      9
+COMMA                ,                         6     10
+IDENT                y                         6     12
+SEMICOLON            ;                         6     13
+IDENT                int                       7      5
+IDENT                x                         7      9
+SEMICOLON            ;                         7     10
+LBRACE               {                         8      5
+IDENT                x                         9      9
+ASSIGN               =                         9     11
+NUMBER               10                        9     13
+SEMICOLON            ;                         9     15
+IDENT                y                        10      9
+ASSIGN               =                        10     11
+NUMBER               20                       10     13
+SEMICOLON            ;                        10     15
+PRINT                print                    11      9
+LPAREN               (                        11     14
+IDENT                x                        11     15
+RPAREN               )                        11     16
+SEMICOLON            ;                        11     17
+PRINT                print                    12      9
+LPAREN               (                        12     14
+IDENT                y                        12     15
+RPAREN               )                        12     16
+SEMICOLON            ;                        12     17
+RBRACE               }                        13      5
+RBRACE               }                        14      1
+EOF                                           15      1

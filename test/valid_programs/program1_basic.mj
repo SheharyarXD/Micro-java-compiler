@@ -1,0 +1,19 @@
+// MicroJava Program 1: Basic program with variables, assignment, and I/O
+// Tests: var decl, assignment, read, print, arithmetic
+
+program BasicDemo
+{
+    void main()
+    int x, y, sum;
+    {
+        // Read two numbers
+        read(x);
+        read(y);
+
+        // Calculate sum
+        sum = x + y;
+
+        // Print result
+        print(sum);
+    }
+}

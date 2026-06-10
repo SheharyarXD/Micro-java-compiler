@@ -1,0 +1,11 @@
+// Invalid MicroJava: Syntax Error - Missing semicolon
+
+program SyntaxError
+{
+    void main()
+    int x
+    {
+        x = 10;
+        print(x);
+    }
+}

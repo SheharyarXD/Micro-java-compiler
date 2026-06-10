@@ -1,0 +1,30 @@
+// MicroJava Program 3: Array operations
+// Tests: array declaration, element access, loops with arrays
+
+program ArrayDemo
+{
+    void main()
+    int[] arr;
+    int i, n, sum;
+    {
+        read(n);
+        arr = new int[n];
+
+        // Fill array
+        i = 0;
+        while (i < n) {
+            arr[i] = i * 2;
+            i = i + 1;
+        }
+
+        // Sum array elements
+        sum = 0;
+        i = 0;
+        while (i < n) {
+            sum = sum + arr[i];
+            i = i + 1;
+        }
+
+        print(sum);
+    }
+}

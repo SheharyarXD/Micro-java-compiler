@@ -1,0 +1,14 @@
+// Invalid MicroJava: Lexical Error - Invalid characters
+
+program LexicalError
+{
+    void main()
+    int x;
+    {
+        x = 10;
+        // Invalid character: @
+        x = x @ 5;
+        // Invalid character: #
+        # x = 20;
+    }
+}

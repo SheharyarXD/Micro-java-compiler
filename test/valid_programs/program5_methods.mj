@@ -1,0 +1,34 @@
+// MicroJava Program 5: Methods with parameters
+// Tests: method declaration, parameter passing, function calls
+
+program MethodDemo
+{
+    // Function to add two numbers
+    int add(int a, int b)
+    {
+        return a + b;
+    }
+
+    // Function to find maximum
+    int max(int a, int b)
+    {
+        if (a > b) {
+            return a;
+        } else {
+            return b;
+        }
+    }
+
+    void main()
+    int x, y, result;
+    {
+        read(x);
+        read(y);
+
+        result = add(x, y);
+        print(result);
+
+        result = max(x, y);
+        print(result);
+    }
+}

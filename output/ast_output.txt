@@ -1,0 +1,121 @@
+ABSTRACT SYNTAX TREE
+============================================================
+Program: DuplicateDecl
+  MethodDecl: void main()
+    VarDecl: int x, y
+    VarDecl: int x
+    Block:
+      Assign:
+        Designator: x
+        =
+        Number: 10
+      Assign:
+        Designator: y
+        =
+        Number: 20
+      Print:
+        Designator: x
+      Print:
+        Designator: y
+
+JSON REPRESENTATION
+============================================================
+{
+  "type": "Program",
+  "name": "DuplicateDecl",
+  "declarations": [],
+  "methods": [
+    {
+      "type": "MethodDecl",
+      "return_type": "void",
+      "name": "main",
+      "params": [],
+      "locals": [
+        {
+          "type": "VarDecl",
+          "var_type": "int",
+          "is_array": false,
+          "names": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "type": "VarDecl",
+          "var_type": "int",
+          "is_array": false,
+          "names": [
+            "x"
+          ]
+        }
+      ],
+      "body": {
+        "type": "Block",
+        "statements": [
+          {
+            "type": "Assign",
+            "designator": {
+              "type": "Designator",
+              "name": "x",
+              "selectors": []
+            },
+            "expr": {
+              "type": "BinaryExpr",
+              "op": null,
+              "left": {
+                "type": "Number",
+                "value": 10
+              },
+              "right": null
+            }
+          },
+          {
+            "type": "Assign",
+            "designator": {
+              "type": "Designator",
+              "name": "y",
+              "selectors": []
+            },
+            "expr": {
+              "type": "BinaryExpr",
+              "op": null,
+              "left": {
+                "type": "Number",
+                "value": 20
+              },
+              "right": null
+            }
+          },
+          {
+            "type": "Print",
+            "expr": {
+              "type": "BinaryExpr",
+              "op": null,
+              "left": {
+                "type": "Designator",
+                "name": "x",
+                "selectors": []
+              },
+              "right": null
+            },
+            "width": null
+          },
+          {
+            "type": "Print",
+            "expr": {
+              "type": "BinaryExpr",
+              "op": null,
+              "left": {
+                "type": "Designator",
+                "name": "y",
+                "selectors": []
+              },
+              "right": null
+            },
+            "width": null
+          }
+        ]
+      }
+    }
+  ]
+}

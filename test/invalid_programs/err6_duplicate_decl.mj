@@ -1,0 +1,14 @@
+// Invalid MicroJava: Semantic Error - Duplicate declaration
+
+program DuplicateDecl
+{
+    void main()
+    int x, y;
+    int x;  // x already declared
+    {
+        x = 10;
+        y = 20;
+        print(x);
+        print(y);
+    }
+}

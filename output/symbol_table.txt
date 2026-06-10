@@ -1,0 +1,12 @@
+======================================================================
+SYMBOL TABLE DUMP
+======================================================================
+Name            Kind         Type        Scope   Line Extra               
+----------------------------------------------------------------------
+ [SCOPE: universe (level 0)]
+  int             class        int             0      0                     
+  char            class        char            0      0                     
+  null            constant     null            0      0                     
+  ord             function     int             0      0 params=['int']      
+  chr             function     char            0      0 params=['char']     
+  len             function     int             0      0 params=['array']    

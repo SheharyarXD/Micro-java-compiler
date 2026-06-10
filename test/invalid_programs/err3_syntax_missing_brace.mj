@@ -1,0 +1,11 @@
+// Invalid MicroJava: Syntax Error - Missing closing brace
+
+program MissingBrace
+{
+    void main()
+    int x;
+    {
+        x = 10;
+        print(x);
+    // Missing closing }
+}
